@@ -1,0 +1,15 @@
+// ==========================================================================
+// COMPONENTE: MODALES (VENTANAS EMERGENTES)
+// ==========================================================================
+
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    z-index: 1000;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}

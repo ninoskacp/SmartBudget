@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBudget - Landing Page</title>
+    <!-- Bootstrap 5 CSS Limpio y Directo -->
+    <link rel="stylesheet" href="https://jsdelivr.net">
+    <!-- Tu archivo principal compilado de SASS -->
+    <link rel="stylesheet" href="scss/main.css">
+</head>
+<body class="bg-light">
+
+    <!-- LAYOUT: CABECERA DE LA PÁGINA (Semántica HTML5) -->
+    <header class="header navbar navbar-expand-lg navbar-dark bg-dark px-4">
+        <div class="container-fluid">
+            <a class="header__logo navbar-brand fw-bold" href="#">SmartBudget</a>
+            <nav class="header__nav text-white d-none d-md-block ms-auto">
+                <span class="px-2">Inicio</span> | 
+                <span class="px-2">Transacciones</span> | 
+                <span class="px-2">Ajustes</span>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO DE LA LANDING PAGE (Modelo de cajas y disposición SASS) -->
+    <section class="hero text-center my-5 p-5 mx-auto rounded shadow-sm container">
+        <h1 class="hero__title display-4 fw-bold">Toma el control definitivo de tu dinero</h1>
+        <p class="hero__subtitle lead text-muted my-4">La aplicación inteligente que te ayuda a registrar tus gastos diarios, planificar tus metas mensuales y ahorrar sin esfuerzo.</p>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+            <button class="btn btn-success btn-lg btn--primary m-2">Crear Cuenta Gratis</button>
+            <button class="btn btn-outline-info btn-lg m-2">Ver Demo en Vivo</button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CARACTERÍSTICAS (Layout Adaptable a dispositivos móviles) -->
+    <section class="container my-5 text-center">
+        <h2 class="h2 text-dark mb-4">¿Por qué elegir SmartBudget?</h2>
+        <div class="row">
+            <!-- Bloque usando componentes Card de Bootstrap 5 + BEM -->
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm border-0 h-100 p-3">
+                    <span class="display-4 my-2">📊</span>
+                    <h4 class="card__title text-dark">Gráficos Simples</h4>
+                    <p class="text-muted small">Visualiza tus flujos de dinero sin complicaciones técnicas.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm border-0 h-100 p-3">
+                    <span class="display-4 my-2">🔒</span>
+                    <h4 class="card__title text-dark">Seguridad Máxima</h4>
+                    <p class="text-muted small">Tus datos financieros viajan totalmente encriptados y seguros.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm border-0 h-100 p-3">
+                    <span class="display-4 my-2">🚀</span>
+                    <h4 class="card__title text-dark">Automatización</h4>
+                    <p class="text-muted small">Vincula tus categorías recurrentes y ahorra tiempo diario.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VISTA PREVIA DEL PANEL (Dashboard Adaptable con Bootstrap Grid) -->
+    <section class="py-5 border-top bg-white">
+        <div class="container">
+            <h2 class="h3 text-center text-dark mb-4">Así luce tu próximo panel de control</h2>
+            
+            <!-- Grid del Dashboard responsivo de Bootstrap 5 -->
+            <div class="row dashboard-grid mb-5">
+                <div class="col-md-4 mb-3">
+                    <div class="card bg-white p-4 shadow-sm border-0">
+                        <h3 class="card__title h6 text-muted text-uppercase">💰 Ingresos Mensuales</h3>
+                        <p class="h3 text-success fw-bold mt-2">$2.500.000</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card bg-white p-4 shadow-sm border-0">
+                        <h3 class="card__title h6 text-muted text-uppercase">📉 Gastos Totales</h3>
+                        <p class="h3 text-danger fw-bold mt-2">$1.120.000</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card bg-white p-4 shadow-sm border-0">
+                        <h3 class="card__title h6 text-muted text-uppercase">🎯 Meta de Ahorro</h3>
+                        <p class="h3 text-primary fw-bold mt-2">$450.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formulario Rápido OOCSS/BEM con clases de Bootstrap 5 -->
+            <div class="card p-4 shadow-sm border-0 mb-5 bg-light">
+                <h3 class="card__title h5 mb-3">📝 Registrar Movimiento</h3>
+                <form class="row g-3 align-items-end">
+                    <div class="col-md-7">
+                        <label class="small fw-bold text-secondary mb-1">Descripción</label>
+                        <input type="text" class="form-control" placeholder="Ej. Supermercado">
+                    </div>
+                    <div class="col-md-3">
+                        <label class="small fw-bold text-secondary mb-1">Monto</label>
+                        <input type="number" class="form-control" placeholder="Ej. 15000">
+                    </div>
+                    <div class="col-md-2">
+                        <button type="submit" class="btn btn-success w-100 btn--primary">Guardar</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Tabla de Transacciones Estilizada -->
+            <div class="card p-4 shadow-sm border-0">
+                <h3 class="card__title h5 mb-3">🕒 Últimas Transacciones</h3>
+                <div class="table-responsive">
+                    <table class="table table-hover table-transactions m-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Detalle</th>
+                                <th>Categoría</th>
+                                <th>Monto</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="align-middle">Suscripción Netflix</td>
+                                <td class="align-middle"><span class="badge rounded-pill bg-info text-dark py-2 px-3">Entretenimiento</span></td>
+                                <td class="align-middle fw-bold text-danger">-$11.990</td>
+                            </tr>
+                            <tr>
+                                <td class="align-middle">Sueldo Quincenal</td>
+                                <td class="align-middle"><span class="badge rounded-pill bg-success py-2 px-3">Ingresos</span></td>
+                                <td class="align-middle fw-bold text-success">+$1.250.000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LAYOUT: PIE DE PÁGINA (Semántica HTML5) -->
+    <footer class="footer bg-dark text-white text-center py-4 mt-auto">
+        <p class="m-0 small">&copy; 2026 SmartBudget. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Bootstrap 5 JavaScript Bundle obligatorio para componentes interactivos -->
+    <script src="https://jsdelivr.net"></script>
+</body>
+</html>

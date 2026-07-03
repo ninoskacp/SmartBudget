@@ -1,0 +1,23 @@
+// ==========================================================================
+// ARCHIVO PRINCIPAL SASS (INDEXADOR) - SMARTBUDGET
+// ==========================================================================
+
+// 1. Herramientas globales y variables
+@import 'abstracts/variables';
+@import 'abstracts/mixins';
+
+// 2. Estilos base y configuraciones de tipografía
+@import 'base/reset';
+@import 'base/typography';
+
+// 3. Estructuras mayores de la interfaz de usuario (Layouts)
+@import 'layouts/header';
+@import 'layouts/footer';
+
+// 4. Elementos y bloques reutilizables (Componentes)
+@import 'components/buttons';
+@import 'components/cards';
+@import 'components/modals';
+
+// 5. Estilos particulares por página
+@import 'pages/home';

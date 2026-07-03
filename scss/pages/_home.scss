@@ -1,0 +1,73 @@
+// ==========================================================================
+// PÁGINA: HOME (INICIO)
+// ==========================================================================
+
+.hero {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 4rem 2rem;
+    text-align: center;
+    border-radius: 12px;
+    margin: 2rem auto;
+    max-width: 1000px;
+
+    &__title {
+        font-size: 2.5rem;
+        color: $color-brand-dark;
+        margin-bottom: 1rem;
+    }
+
+    &__subtitle {
+        font-size: 1.2rem;
+        color: #555555;
+        margin-bottom: 2rem;
+    }
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto 3rem auto;
+    padding: 0 1rem;
+}
+// Estilos para la tabla de movimientos financieros
+.table-transactions {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+
+    th, td {
+        padding: 1rem;
+        border-bottom: 1px solid #e9ecef;
+    }
+
+    th {
+        background-color: #f8f9fa;
+        color: #777777;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    tr:hover {
+        background-color: #fcfcfc;
+    }
+}
+// Forzar el alineamiento de tarjetas en Bootstrap 5
+.row {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+}
+
+// Darle el ancho correcto a cada columna para que quepan las 3 arriba
+.col-md-4 {
+    flex: 0 0 31% !important;
+    max-width: 31% !important;
+    margin: 1% !important;
+    min-width: 250px; // Evita que se encojan de más en celulares
+}

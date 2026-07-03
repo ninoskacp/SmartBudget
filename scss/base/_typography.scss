@@ -1,0 +1,13 @@
+// ==========================================================================
+// CONFIGURACIÓN DE TIPOGRAFÍA
+// ==========================================================================
+
+body {
+    font-family: $font-custom;
+    color: $color-brand-dark;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
