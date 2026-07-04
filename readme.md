@@ -55,7 +55,7 @@ Si deseas ejecutar este proyecto localmente, sigue estos pasos:
 ## 👤 Autor
 
 *   **Ninoska Castro Perez** - *Desarrollador Front-end* - [ninoskacp](https://github.com)
-*
+
 ---
 
 ## 📐 Justificación Metodológica y de Diseño
@@ -65,4 +65,3 @@ Para el desarrollo de **SmartBudget** se aplicaron las mejores prácticas de la 
 *   **Patrón Arquitectónico SASS (7-1):** Se estructuró el proyecto dividiendo los estilos en carpetas específicas (`abstracts`, `base`, `components`, `layout`, `pages`). Esto evita el código espagueti, facilita la localización de errores y permite modularizar los archivos de estilos de manera profesional.
 *   **Metodología BEM (Block-Element-Modifier):** Se utilizó para nombrar las clases de CSS (ej. `.card`, `.card__button`, `.card__button--success`). Esto elimina los problemas de especificidad, asegura que los estilos no se rompan entre componentes y hace que el código sea autodocumentado y fácil de leer para otros desarrolladores.
 *   **Framework Bootstrap 5:** Se seleccionó para acelerar el desarrollo del diseño adaptativo a través de su sistema de grilla fluida (`Grid System`) y utilidades de espaciado. Esto garantiza una experiencia de usuario consistente, óptima y accesible.
-*
